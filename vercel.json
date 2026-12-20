@@ -1,5 +1,12 @@
 {
   "rewrites": [
-    { "source": "/capa-portal.jpg", "destination": "/api/capa" }
+    {
+      "source": "/capa-portal.jpg",
+      "destination": "/api/capa"
+    },
+    {
+      "source": "/video-locutor.mp4",
+      "destination": "/api/video-locutor"
+    }
   ]
 }
