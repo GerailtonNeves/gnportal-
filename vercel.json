@@ -7,6 +7,10 @@
     {
       "source": "/video-locutor.mp4",
       "destination": "/api/video-locutor"
+    },
+    {
+      "source": "/video-locutor-2.mp4",
+      "destination": "/api/video-locutor"
     }
   ]
 }
