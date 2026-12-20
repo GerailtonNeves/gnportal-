@@ -807,9 +807,11 @@ footer h3.col::after{content:"";display:block;width:38px;height:3px;background:v
       </div>
     </article>
 
-    <!-- Lanchonete Mary Salgados: em destaque, com as fotos dos salgados
-         (voltou a aparecer a pedido do dono em 19/12/2026). -->
-    <article class="evento loja protecao-card mary-destaque reveal" data-cidade="Itaquaquecetuba">
+    <!-- Lanchonete Mary Salgados: OCULTA a pedido do dono em 20/12/2026
+         (data-oculto="true" — não aparece para o visitante, mas fica
+         guardada com fotos e contatos; para mostrar de novo, basta
+         tirar o data-oculto). -->
+    <article class="evento loja protecao-card mary-destaque reveal" data-cidade="Itaquaquecetuba" data-oculto="true">
       <div class="loja-arte">
         <span class="letra" aria-hidden="true">M</span>
         <span class="pill selo-destaque">★ EM DESTAQUE</span>
