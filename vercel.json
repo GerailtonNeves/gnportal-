@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/capa-portal.jpg", "destination": "/api/capa" }
+  ]
+}
